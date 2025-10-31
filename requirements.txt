@@ -1,0 +1,9 @@
+# 対象ファイルをステージング（一時領域）に追加
+git add 4_gui_cloud.py requirements.txt
+cp 3_gui.py 4_gui_cloud.py
+
+# ステージングされたファイルをコミット（変更として記録）
+git commit -m "本番環境にデプロイ"
+
+# コミットした内容をプッシュ（アップロード）
+git push origin main
